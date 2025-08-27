@@ -34,7 +34,7 @@ public class Banco {
                 }
 
                 case 2 -> {
-                    System.out.println("Voce escolheu fazer um Sacar");
+                    System.out.println("Voce escolheu fazer um Saque");
 
                     System.out.println("Quanto deseja sacar?");
                     double saque = scanner.nextDouble();
