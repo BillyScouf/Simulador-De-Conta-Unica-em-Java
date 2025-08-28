@@ -7,14 +7,6 @@ public class ContaController implements ContaInterface {
     private double conta = 100000;
     private String titular = "Andersio Lopes";
 
-    public double getConta() {
-        return conta;
-    }
-
-    public String getTitular() {
-        return titular;
-    }
-
     @Override
     public void depositar(double valor) {
         if (valor>=0){
