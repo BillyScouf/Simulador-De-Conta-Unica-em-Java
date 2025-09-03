@@ -9,10 +9,10 @@ public class ContaController implements ContaInterface {
 
     @Override
     public void depositar(double valor) {
-        if (valor>=0){
+        if (valor>0){
             this.conta += valor;
             System.out.println("Deposito realizado com sucesso");
-        }else return ;
+        }else System.out.println("O saldo nao pode ser negativo");
 
     }
 
